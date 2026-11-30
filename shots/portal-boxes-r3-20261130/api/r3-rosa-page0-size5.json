@@ -1,0 +1,109 @@
+{
+ "request": "GET /v1/portal/boxes?page=0&size=5",
+ "status": 200,
+ "body": {
+  "results": [
+   {
+    "asset_id": "01a2287b-a7e7-788f-a826-59c7ee90ef35",
+    "serial_number": "QA9906-BX-DST",
+    "asset_type": "QA9906 Roll-off",
+    "site_id": "01a2287a-efef-788f-a825-f260817680f7",
+    "site_name": "QA9906 Oak St Job Site",
+    "site_address": {
+     "street": "1200 Oak St",
+     "unit": null,
+     "city": "Plano",
+     "state": "TX",
+     "zip": "75023",
+     "formatted": "1200 Oak St, Plano, TX 75023"
+    },
+    "out_since": "2026-11-01T04:30:00.000Z",
+    "days_out": 30,
+    "included_days": null,
+    "days_left": null,
+    "days_over": null
+   },
+   {
+    "asset_id": "01a2287c-5672-788f-a827-1ebd3a006c7a",
+    "serial_number": "QA9906-BX-HOP",
+    "asset_type": "QA9906 Roll-off",
+    "site_id": "01a2287a-f8ce-788f-a825-fd9d75cf699f",
+    "site_name": "QA9906 Elm Ave Rebuild",
+    "site_address": {
+     "street": "88 Elm Ave",
+     "unit": null,
+     "city": "Plano",
+     "state": "TX",
+     "zip": "75023",
+     "formatted": "88 Elm Ave, Plano, TX 75023"
+    },
+    "out_since": "2026-11-15T15:00:00.000Z",
+    "days_out": 15,
+    "included_days": null,
+    "days_left": null,
+    "days_over": null
+   },
+   {
+    "asset_id": "01a2287b-5c5c-788f-a826-1ab835d66686",
+    "serial_number": "QA9906-BX-4471",
+    "asset_type": "QA9906 Roll-off",
+    "site_id": "01a2287a-efef-788f-a825-f260817680f7",
+    "site_name": "QA9906 Oak St Job Site",
+    "site_address": {
+     "street": "1200 Oak St",
+     "unit": null,
+     "city": "Plano",
+     "state": "TX",
+     "zip": "75023",
+     "formatted": "1200 Oak St, Plano, TX 75023"
+    },
+    "out_since": "2026-11-17T14:02:00.000Z",
+    "days_out": 13,
+    "included_days": null,
+    "days_left": null,
+    "days_over": null
+   },
+   {
+    "asset_id": "01a2287c-29fa-788f-a826-c51fa454f6d3",
+    "serial_number": "QA9906-BX-DEL",
+    "asset_type": "QA9906 Roll-off",
+    "site_id": "01a2287a-efef-788f-a825-f260817680f7",
+    "site_name": "QA9906 Oak St Job Site",
+    "site_address": {
+     "street": "1200 Oak St",
+     "unit": null,
+     "city": "Plano",
+     "state": "TX",
+     "zip": "75023",
+     "formatted": "1200 Oak St, Plano, TX 75023"
+    },
+    "out_since": "2026-11-21T15:00:00.000Z",
+    "days_out": 9,
+    "included_days": null,
+    "days_left": null,
+    "days_over": null
+   },
+   {
+    "asset_id": "01a2287c-38ee-788f-a826-f2953a9d6d04",
+    "serial_number": "QA9906-BX-AGAIN",
+    "asset_type": "QA9906 Roll-off",
+    "site_id": "01a2287a-efef-788f-a825-f260817680f7",
+    "site_name": "QA9906 Oak St Job Site",
+    "site_address": {
+     "street": "1200 Oak St",
+     "unit": null,
+     "city": "Plano",
+     "state": "TX",
+     "zip": "75023",
+     "formatted": "1200 Oak St, Plano, TX 75023"
+    },
+    "out_since": "2026-11-24T18:00:00.000Z",
+    "days_out": 6,
+    "included_days": null,
+    "days_left": null,
+    "days_over": null
+   }
+  ],
+  "total": 11
+ }
+}

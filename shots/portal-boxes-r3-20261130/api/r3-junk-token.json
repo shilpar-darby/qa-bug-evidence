@@ -1,0 +1,10 @@
+{
+ "request": "GET /v1/portal/boxes",
+ "status": 401,
+ "body": {
+  "message": "Access token is not valid.",
+  "timestamp": "2026-11-30T08:55:04.087767038",
+  "errorCode": "AUTH-401",
+  "statusCode": 401
+ }
+}

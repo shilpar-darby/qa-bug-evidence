@@ -1,0 +1,69 @@
+{
+ "request": "GET /v1/portal/boxes",
+ "status": 200,
+ "body": {
+  "results": [
+   {
+    "asset_id": "01a2297d-ec5a-7ff9-b4a5-6110ec3264da",
+    "serial_number": "4388",
+    "asset_type": "Roll-off",
+    "site_id": "01a2297d-ac05-7ff9-b4a5-2438b7da7a3a",
+    "site_name": "40 Pine Avenue",
+    "site_address": {
+     "street": "40 Pine Avenue",
+     "unit": null,
+     "city": "Plano",
+     "state": "TX",
+     "zip": "75023",
+     "formatted": "40 Pine Avenue, Plano, TX 75023"
+    },
+    "out_since": "2026-11-29T22:47:29.955Z",
+    "days_out": 1,
+    "included_days": null,
+    "days_left": null,
+    "days_over": null
+   },
+   {
+    "asset_id": "01a2297d-ccf5-7ff9-b4a5-4408dfd141af",
+    "serial_number": "4471",
+    "asset_type": "Roll-off",
+    "site_id": "01a2297d-a2a9-7ff9-b4a5-1c8ba20e6045",
+    "site_name": "12 Oak Street",
+    "site_address": {
+     "street": "12 Oak Street",
+     "unit": null,
+     "city": "Plano",
+     "state": "TX",
+     "zip": "75023",
+     "formatted": "12 Oak Street, Plano, TX 75023"
+    },
+    "out_since": "2026-11-29T22:47:23.045Z",
+    "days_out": 1,
+    "included_days": null,
+    "days_left": null,
+    "days_over": null
+   },
+   {
+    "asset_id": "01a2297d-df58-7ff9-b4a5-51fe96eb89de",
+    "serial_number": "4510",
+    "asset_type": "Roll-off",
+    "site_id": "01a2297d-a2a9-7ff9-b4a5-1c8ba20e6045",
+    "site_name": "12 Oak Street",
+    "site_address": {
+     "street": "12 Oak Street",
+     "unit": null,
+     "city": "Plano",
+     "state": "TX",
+     "zip": "75023",
+     "formatted": "12 Oak Street, Plano, TX 75023"
+    },
+    "out_since": "2026-11-29T22:47:26.463Z",
+    "days_out": 1,
+    "included_days": null,
+    "days_left": null,
+    "days_over": null
+   }
+  ],
+  "total": 3
+ }
+}

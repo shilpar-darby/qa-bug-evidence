@@ -1,0 +1,10 @@
+{
+ "request": "GET /v1/portal/boxes",
+ "status": 401,
+ "body": {
+  "message": "Token-type is not a portal session token",
+  "timestamp": "2026-11-30T08:55:03.618875793",
+  "errorCode": "PORTAL-401",
+  "statusCode": 401
+ }
+}
