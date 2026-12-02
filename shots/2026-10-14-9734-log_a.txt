@@ -1,0 +1,27 @@
+11:22:49Z  Row 9: padded mixed-case email
+  POST /v1/public/signup/password {"email_id": "  QA.Darby.Test+9734P1@Gmail.COM  ", "password": "<hidden>", "time_zone": "America/Chicago"}
+  -> {"masked_email": "q*******************@gmail.com", "wait_token": "[REDACTED]"}
+
+11:22:49Z  Row 9b: resend with the padded email
+  POST /v1/public/signup/password/resend {"email_id": " QA.Darby.Test+9734P1@Gmail.COM "}
+  -> {"sent": true}
+
+11:22:50Z  Row 9c: blank email
+  POST /v1/public/signup/password {"email_id": "   ", "password": "<hidden>", "time_zone": "America/Chicago"}
+  -> {"ERR": 400, "body": "{\"statusCode\":400,\"message\":\"email_id: Email is required\",\"errorCode\":\"BAD_REQUEST\",\"timestamp\":\"2026-12-02T11:22:50.353Z\",\"path\":\"/v1/public/signup/password\",\"trace_id\":\"01a2367e-346e-75bc-82ad-528d09355a33\"}"}
+
+11:22:51Z  Row 9d: not-an-email
+  POST /v1/public/signup/password {"email_id": "not-an-email", "password": "<hidden>", "time_zone": "America/Chicago"}
+  -> {"ERR": 400, "body": "{\"statusCode\":400,\"message\":\"email_id: A valid email is required\",\"errorCode\":\"BAD_REQUEST\",\"timestamp\":\"2026-12-02T11:22:51.287Z\",\"path\":\"/v1/public/signup/password\",\"trace_id\":\"01a2367e-3815-72d7-b2f1-cd9498c31e89\"}"}
+
+11:22:52Z  Row 4: weak password abc
+  POST /v1/public/signup/password {"email_id": "qa.darby.test+9734w@gmail.com", "password": "<hidden>", "time_zone": "America/Chicago"}
+  -> {"ERR": 400, "body": "{\"statusCode\":400,\"message\":\"Password must be at least 8 characters long, and contain at least one uppercase letter, and contain at least one number, and contain at least one special character.\",\"errorCode\":\"BAD_REQUEST\",\"timestamp\":\"2026-12-02T11:22:52.178Z\",\"path\":\"/v1/public/signup/password\",\"trace_id\":\"01a2367e-3b90-766b-8acd-17702b089c5c\"}"}
+
+11:22:53Z  Row 7: bad time zone
+  POST /v1/public/signup/password {"email_id": "qa.darby.test+9734w@gmail.com", "password": "<hidden>", "time_zone": "Mars/Olympus"}
+  -> {"ERR": 400, "body": "{\"statusCode\":400,\"message\":\"Invalid time zone\",\"errorCode\":\"BAD_REQUEST\",\"timestamp\":\"2026-12-02T11:22:53.080Z\",\"path\":\"/v1/public/signup/password\",\"trace_id\":\"01a2367e-3f16-762f-aeb9-fcf3c5df4b91\"}"}
+
+11:22:54Z  Row 17: right password, not verified yet
+  POST /v1/tokens {"email_id": "qa.darby.test+9734p1@gmail.com", "password": "<hidden>"}
+  -> {"ERR": 403, "body": "{\"statusCode\":403,\"message\":\"This email has not been verified yet. Check your inbox for the verify link.\",\"errorCode\":\"FORBIDDEN\",\"timestamp\":\"2026-12-02T11:22:54.088Z\",\"path\":\"/v1/tokens\",\"trace_id\":\"01a2367e-42a4-77ea-8b63-d97651c3ed30\"}"}

@@ -1,0 +1,100 @@
+11:25:24Z  Row 3: waiting device status read
+  GET /v1/public/signup/password/status
+{
+ "verified": true,
+ "link_token": "[REDACTED]"
+}
+
+11:25:25Z  Row 3: waiting device redeems link_token
+  POST /v1/tokens/login-with-link
+{
+ "scope": "app",
+ "stage": "ACCESS",
+ "access_token": "[REDACTED]",
+ "refresh_token": "[REDACTED]",
+ "token_type": "Bearer"
+}
+
+11:25:26Z  Row 19: password sign-in after verify (lower-case address)
+  POST /v1/tokens
+{
+ "scope": "app",
+ "stage": "ACCESS",
+ "access_token": "[REDACTED]",
+ "refresh_token": "[REDACTED]",
+ "token_type": "Bearer"
+}
+
+11:25:27Z  Row 9/21: /v1/me as new owner
+  GET /v1/me
+{
+ "tenant_id": 2612027,
+ "email_id": "qa.darby.test+9734p1@gmail.com",
+ "role_name": "Admin",
+ "user_type": "ADMIN"
+}
+
+11:25:28Z  Row 9/21: /v1/tenants as new owner
+  GET /v1/tenants
+{
+ "organization_name": "New business",
+ "email_id": "qa.darby.test+9734p1@gmail.com",
+ "time_zone": "America/Chicago",
+ "units": "imperial",
+ "address_zip": null,
+ "signup_source": "SELF_SERVE",
+ "onboarding_flow": "V2"
+}
+
+11:25:30Z  Support: search new business
+  POST /v1/support/tenants/search
+{
+ "results": [
+  {
+   "tenant_id": 2612027,
+   "name": "New business",
+   "email_id": "qa.darby.test+9734p1@gmail.com",
+   "reply_to_email": null,
+   "phone_no": null,
+   "sic_code": null,
+   "business_type": null,
+   "logo_url": null,
+   "primary_color": "#E50914",
+   "accent_color": "#64748b",
+   "estimate_expiry_days": 30,
+   "language": "en",
+   "date_format": "MM/DD/YYYY",
+   "time_format": "hh:mm A",
+   "date_time_format": "MM/DD/YYYY hh:mm A",
+   "time_zone": "America/Chicago",
+   "time_zone_source": "DECLARED",
+   "units": "imperial",
+   "currency": "USD",
+   "dark_mode_enabled": false,
+   "tax_calculation_enabled": false,
+   "credential_expiry_notify_holder": true,
+   "allow_multiple_option_approval": false,
+   "create_job_on_approval": true,
+   "send_business_signed_copy": true,
+   "book_closest_technician_on_approval": false,
+   "default_job_duration_in_min": null,
+   "agreement_notice_days": 30,
+   "pricebook_margin_floor_percent": 40,
+   "job_close_out_signoff_enabled": false,
+   "contractor_license_number": null,
+   "contractor_license_state": null,
+   "pesticide_notice_ask_signature": true,
+   "invoice_footer": null,
+   "recommendation_distance_source": "TECH_LOCATION",
+   "business_name": null,
+   "legal_business_type": null,
+   "ein": null,
+   "company_type": null,
+   "business_industry": null,
+   "region_of_operation": null,
+   "website_url": null,
+   "social_media_url": null,
+   "vertical": null,
+   "services": [],
+   "service_area": null,
+   "owner_name":
