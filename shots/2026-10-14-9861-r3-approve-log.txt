@@ -1,0 +1,80 @@
+at 2026-12-02T10:16:02.935743Z
+APPROVE {
+ "growth_action_id": "01a2317e-758a-7ddd-8ec9-17e86899568c",
+ "type": "win_back",
+ "severity": "info",
+ "summary": "6 past customers haven't booked in 6 months",
+ "detail": "Last paid job 2026-02-10 to 2026-03-12 \u00b7 11 with an email \u00b7 0 opted out",
+ "why": {
+  "rows": [
+   {
+    "label": "Past customers to win back",
+    "value": "6",
+    "source": "Jobs, imported job history and customers"
+   },
+   {
+    "label": "Their last paid job",
+    "value": "2026-02-10 to 2026-03-12",
+    "source": "Jobs and imported job history",
+    "date_range": {
+     "to": "2026-03-12",
+     "from": "2026-02-10"
+    }
+   },
+   {
+    "label": "Lapsed paid customers with an email",
+    "value": "11",
+    "source": "Customers"
+   },
+   {
+    "label": "Opted out or bounced",
+    "value": "0",
+    "source": "Email opt-outs and bounces"
+   },
+   {
+    "label": "Contacted in the last 90 days or already in a win-back sequence",
+    "value": "5",
+    "source": "Messages, calls and win-back sequences"
+   },
+   {
+    "label": "Nudge threshold",
+    "value": "3 customers with a paid job, no job in 6 months and no contact in 90 days",
+    "source": "Growth nudges"
+   }
+  ]
+ },
+ "payload": {
+  "customer_ids": [
+   "01a1c9db-1ca4-7fff-a20b-e735efdae16f",
+   "01a1c9db-203d-7fff-a20b-eb3bcbe45450",
+   "01a1c9db-241d-7fff-a20b-f72c6650812d",
+   "01a1ab40-15b6-707f-bc67-da799e5f9635",
+   "01a1ab40-142b-77db-bd3e-1f5a34161f5d",
+   "01a1ab40-12c6-7529-ac44-a9e2bc075f59"
+  ],
+  "win_back_opted_out": 0,
+  "win_back_with_email": 11,
+  "win_back_last_paid_to": "2026-03-12",
+  "win_back_last_paid_from": "2026-02-10",
+  "win_back_counts_are_floor": false
+ },
+ "period": "2026-12",
+ "status": "approved",
+ "result": {
+  "did": "started",
+  "detail": "6 win-back sequences started.",
+  "skipped": [],
+  "started_count": 6
+ },
+ "snoozed_until": null,
+ "decided_name": "Shilpa R",
+ "decided_at": "2026-12-02T10:16:03.305Z",
+ "created_at": "2026-12-01T12:05:00.938Z",
+ "expires_at": "2026-12-15T12:05:00.938Z"
+}
+APPROVE AGAIN {"ERR": 409, "body": "{\"statusCode\":409,\"message\":\"This nudge is already approved.\",\"errorCode\":\"DUPLICATE_DATA\",\"timestamp\":\"2026-12-02T10:16:04.267Z\",\"path\":\"/v1/growth/actions/01a2317e-758a-7ddd-8ec9-17e86899568c/approve\",\"trace_id\":\"61909ddf-ee39-11f1-a703-7f9f06bd8f6e\",\"details\":{\"reason\":\"not_open\",\"status\":\"approved\"}}"}
+DECISIONS {
+ "results": [],
+ "total": 0
+}
+OPEN NOW [('speed_to_lead', 'open'), ('spend_reallocation', 'open')]

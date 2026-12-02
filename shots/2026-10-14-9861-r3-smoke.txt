@@ -1,0 +1,8 @@
+at 2026-12-02T10:19:49.131015+00:00
+AUDIENCE {"received": 2, "will_send": 1, "recipients": ["01a1c9db-241d-7fff-a20b-f72c6650812d"], "left_out": {"unsubscribed": 0, "promotions_off": 0, "invalid_email": 0, "no_email": 0, "not_found": 1, "duplicate_email": 0, "previously_sent": 0, "send_failed": 0, "not_attempted": 0}}
+LIST {"results": [], "total": 12}
+NOLOGIN {"ERR": 401, "body": "{\"message\":\"Access token is missing\",\"timestamp\":\"2026-12-02T10:19:51.38155054\",\"errorCode\":\"GA004\",\"statusCode\":401}"}
+OPEN [('speed_to_lead', 'open'), ('spend_reallocation', 'open')]
+(none) 12 12 [{"campaign_key": "qa9861-r2-row19", "campaign_name": "QA9861 R2 Row19", "subject": "QA9861 R2 footer <b>{first_name}</b>", "sent_at": "2026-11-29T19:39:55.269Z", "sent": 1, "delivered": 1, "bounced": 0, "unsubscribed": 0}]
+?page=0 12 12 [{"campaign_key": "qa9861-r2-row19", "campaign_name": "QA9861 R2 Row19", "subject": "QA9861 R2 footer <b>{first_name}</b>", "sent_at": "2026-11-29T19:39:55.269Z", "sent": 1, "delivered": 1, "bounced": 0, "unsubscribed": 0}]
+?page=2 12 0 []
