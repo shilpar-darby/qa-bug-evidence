@@ -1,0 +1,152 @@
+## Row 4: old sign-up, ask for the emailed code
+2026-12-02T04:57:38Z  as no sign-in
+request: POST /v1/public/signup/send-code {"email_id": "qa.darby.test+9732c@gmail.com"}
+{
+ "sent": true
+}
+
+## Row 2: new password sign-up with the default on
+2026-12-02T04:57:40Z  as no sign-in
+request: POST /v1/public/signup/password {"email_id": "qa.darby.test+9732d@gmail.com", "password": "<hidden>", "time_zone": "America/Chicago"}
+{
+ "masked_email": "q******************@gmail.com",
+ "wait_token": "[REDACTED]"
+}
+
+## Row 5: support creates a business with the default on
+2026-12-02T04:57:42Z  as Owais support login (SUPPORT_L2)
+request: POST /v1/support/tenants {"first_name": "Shilpa", "last_name": "QA9732", "email_id": "qa.darby.test+9732s@gmail.com", "organization_name": "QA9732 Support Made 2026-12-02", "time_zone": "America/Chicago", "modules": [{"name": "LIVE", "features": [{"name": "LIVE", "permission": 3}]}, {"name": "SETTING", "features": [{"name": "PEOPLE", "permission": 3}, {"name": "ROLE", "permission": 3}, {"name": "SETTING", "permission": 3}, {"name": "TENANT", "permission": 3}]}]}
+{
+ "ERR": 400,
+ "body": "{\"statusCode\":400,\"message\":\"Invalid Last name \u2014 2-40 characters: letters, spaces, and ' . -\",\"errorCode\":\"BAD_REQUEST\",\"timestamp\":\"2026-12-02T04:57:41.271Z\",\"path\":\"/v1/support/tenants\",\"trace_id\":\"e74b0ed3-ee0c-11f1-a703-11135b47f461\"}"
+}
+
+## Row 5: support creates a business with the default on (retry, valid last name)
+2026-12-02T04:58:51Z  as Owais support login (SUPPORT_L2)
+request: POST /v1/support/tenants {"first_name": "Shilpa", "last_name": "QA Onboard", "email_id": "qa.darby.test+9732s@gmail.com", "organization_name": "QA9732 Support Made 2026-12-02", "time_zone": "America/Chicago", "modules": [{"name": "LIVE", "features": [{"name": "LIVE", "permission": 3}]}, {"name": "SETTING", "features": [{"name": "PEOPLE", "permission": 3}, {"name": "ROLE", "permission": 3}, {"name": "SETTING", "permission": 3}, {"name": "TENANT", "permission": 3}]}]}
+{
+ "tenant_id": 2612022,
+ "name": "QA9732 Support Made 2026-12-02",
+ "email_id": "qa.darby.test+9732s@gmail.com",
+ "phone_no": null,
+ "sic_code": null,
+ "business_type": null,
+ "user_id": "01a2351e-a360-7cc3-81b7-fe9d8079f7fa",
+ "first_name": "Shilpa",
+ "last_name": "QA Onboard",
+ "role_id": "01a2351e-a35b-7cc3-81b7-c1c7be5a0f62"
+}
+
+## Row 4: old sign-up with the code, default on
+2026-12-02T05:01:20Z  as no sign-in
+request: POST /v1/public/signup {"organization_name": "QA9732 Birch Lane Electric", "first_name": "Rhea", "last_name": "Kowalski", "email_id": "qa.darby.test+9732c@gmail.com", "time_zone": "America/Chicago", "zip": "75074", "code": "<from mail>"}
+{
+ "tenant_id": 2612023,
+ "user_id": "01a23520-eb0a-7cc3-81bf-d9b89214870d",
+ "link_token": "[REDACTED]"
+}
+
+## Row 4: new owner redeems the sign-in link
+2026-12-02T05:01:21Z  as link token
+request: POST /v1/tokens/login-with-link 
+{
+ "scope": "app",
+ "stage": "ACCESS",
+ "access_token": "[REDACTED]",
+ "refresh_token": "[REDACTED]",
+ "token_type": "Bearer"
+}
+
+## Row 4: new owner reads own business
+2026-12-02T05:01:22Z  as new owner
+request: GET /v1/tenants 
+{
+ "tenant_id": null,
+ "organization_name": "QA9732 Birch Lane Electric",
+ "onboarding_flow": "V1",
+ "product_path": null,
+ "signup_source": "SELF_SERVE",
+ "created_at": null,
+ "updated_at": null
+}
+
+## Rows 2, 4, 5: support reads the three businesses made today
+2026-12-02T05:01:49Z  as Owais support login
+request: POST /v1/support/tenants/search 
+[
+ {
+  "tenant_id": 2612021,
+  "name": "New business",
+  "email_id": "qa.darby.test+9732d@gmail.com",
+  "signup_source": "SELF_SERVE",
+  "onboarding_flow": "V2",
+  "created_at": "2026-12-02T04:57:39.058Z",
+  "updated_at": "2026-12-02T04:57:39.058Z"
+ },
+ {
+  "tenant_id": 2612023,
+  "name": "QA9732 Birch Lane Electric",
+  "email_id": "qa.darby.test+9732c@gmail.com",
+  "signup_source": "SELF_SERVE",
+  "onboarding_flow": "V1",
+  "created_at": "2026-12-02T05:01:19.488Z",
+  "updated_at": "2026-12-02T05:01:19.488Z"
+ },
+ {
+  "tenant_id": 2612022,
+  "name": "QA9732 Support Made 2026-12-02",
+  "email_id": "qa.darby.test+9732s@gmail.com",
+  "signup_source": null,
+  "onboarding_flow": "V1",
+  "created_at": "2026-12-02T04:58:50.070Z",
+  "updated_at": "2026-12-02T04:58:50.070Z"
+ }
+]
+
+## Row 6: every business made before the switch, read again after restart
+2026-12-02T05:01:49Z  as Owais support login
+request: None  
+{
+ "self_serve_v1_before": 77,
+ "changed_flow_since_first_read": [],
+ "2611293_now": {
+  "tenant_id": 2611293,
+  "name": "QA9732 Cedar Ridge Heating",
+  "email_id": "qa.darby.test+9732a@gmail.com",
+  "signup_source": "SELF_SERVE",
+  "onboarding_flow": "V1",
+  "created_at": "2026-11-29T16:05:19.420Z",
+  "updated_at": "2026-11-29T16:12:02.729Z"
+ },
+ "26113010_now": {
+  "tenant_id": 26113010,
+  "name": "qa-onb-v2-a25",
+  "email_id": "sagard+qa-onb-v2-a25@servinix.com",
+  "signup_source": "SELF_SERVE",
+  "onboarding_flow": "V1",
+  "created_at": "2026-11-30T12:58:41.844Z",
+  "updated_at": "2026-11-30T12:58:41.844Z"
+ }
+}
+
+## Row 10: AI-reviewer support login (below L2) tries the switch
+2026-12-02T05:01:52Z  as shilpar+aireviewer (SUPPORT_AI_REVIEWER)
+request: PUT /v1/support/tenants/2612022/onboarding-flow {"onboarding_flow": "V2"}
+{
+ "ERR": 403,
+ "body": "{\"message\":\"You do not have access to this resource.\",\"timestamp\":\"2026-12-02T05:01:52.038044387\",\"errorCode\":\"GA002\",\"statusCode\":403}"
+}
+
+## Row 10: read the business after the refused call
+2026-12-02T05:02:01Z  as Owais support login
+request: None  
+{
+ "tenant_id": 2612022,
+ "name": "QA9732 Support Made 2026-12-02",
+ "email_id": "qa.darby.test+9732s@gmail.com",
+ "signup_source": null,
+ "onboarding_flow": "V1",
+ "created_at": "2026-12-02T04:58:50.070Z",
+ "updated_at": "2026-12-02T04:58:50.070Z"
+}
+
