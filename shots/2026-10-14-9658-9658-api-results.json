@@ -1,0 +1,1149 @@
+{
+ "R1_off": {
+  "request": {
+   "date": "2026-12-14",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "lat": 33.2148,
+     "lng": -97.1331,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    },
+    {
+     "id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    },
+    {
+     "id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    }
+   ],
+   "jobs": [
+    {
+     "id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "lat": 32.7763,
+     "lng": -96.7969,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "lat": 32.82,
+     "lng": -96.789,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    },
+    {
+     "id": "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "lat": 32.7473,
+     "lng": -97.0845,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f3e3-744f-b73c-680a99ff39d6",
+     "lat": 32.87,
+     "lng": -96.94,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    },
+    {
+     "id": "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "lat": 32.912,
+     "lng": -96.64,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f65e-744f-b73c-ec99bd431b17",
+     "lat": 33.039,
+     "lng": -96.803,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    }
+   ]
+  },
+  "routes": [
+   {
+    "tech": "OptDoors Tech 07",
+    "jobs": [
+     "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "01a2179e-f123-744f-b73b-edbd2558ed3c"
+    ]
+   },
+   {
+    "tech": "OptDoors Tech 08",
+    "jobs": [
+     "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "01a2179e-f3e3-744f-b73c-680a99ff39d6"
+    ]
+   },
+   {
+    "tech": "OptDoors Tech 09",
+    "jobs": [
+     "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "01a2179e-f65e-744f-b73c-ec99bd431b17"
+    ]
+   }
+  ],
+  "stability": {
+   "prev_solve_id": null,
+   "locked_jobs": [
+    {
+     "job_id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "tech_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "tech_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "tech_id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f3e3-744f-b73c-680a99ff39d6",
+     "tech_id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "tech_id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f65e-744f-b73c-ec99bd431b17",
+     "tech_id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "source": "protect_jobs",
+     "position_pinned": false
+    }
+   ],
+   "moves_proposed": 0,
+   "moves_accepted": 0,
+   "moves_reverted_threshold": 0,
+   "moves_reverted_cap": 0,
+   "improvement_minutes": 0,
+   "threshold_minutes": 0,
+   "max_reassignments": 0,
+   "reverted_to_incumbent": false,
+   "stage": 3
+  },
+  "unassigned": []
+ },
+ "R2e_drag_prev_tw": {
+  "request": {
+   "date": "2026-12-14",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "lat": 33.2148,
+     "lng": -97.1331,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    },
+    {
+     "id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    },
+    {
+     "id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    }
+   ],
+   "jobs": [
+    {
+     "id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "lat": 32.7763,
+     "lng": -96.7969,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "lat": 32.82,
+     "lng": -96.789,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    },
+    {
+     "id": "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "lat": 32.7473,
+     "lng": -97.0845,
+     "duration_min": 60,
+     "time_window": {
+      "start": "07:00",
+      "end": "17:00"
+     }
+    },
+    {
+     "id": "01a2179e-f3e3-744f-b73c-680a99ff39d6",
+     "lat": 32.87,
+     "lng": -96.94,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    },
+    {
+     "id": "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "lat": 32.912,
+     "lng": -96.64,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f65e-744f-b73c-ec99bd431b17",
+     "lat": 33.039,
+     "lng": -96.803,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    }
+   ],
+   "stability": {
+    "prev_solve_id": "01a23adf-78a8-701b-ad37-59fdcbe0bec3",
+    "pin_jobs": [
+     {
+      "job_id": "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+      "tech_id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+      "start_min": 180
+     }
+    ]
+   }
+  },
+  "routes": [
+   {
+    "tech": "OptDoors Tech 07",
+    "jobs": [
+     "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "01a2179e-f123-744f-b73b-edbd2558ed3c"
+    ]
+   },
+   {
+    "tech": "OptDoors Tech 08",
+    "jobs": [
+     "01a2179e-f3e3-744f-b73c-680a99ff39d6"
+    ]
+   },
+   {
+    "tech": "OptDoors Tech 09",
+    "jobs": [
+     "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "01a2179e-f65e-744f-b73c-ec99bd431b17"
+    ]
+   }
+  ],
+  "stability": {
+   "prev_solve_id": "01a23adf-78a8-701b-ad37-59fdcbe0bec3",
+   "locked_jobs": [
+    {
+     "job_id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "tech_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "tech_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f3e3-744f-b73c-680a99ff39d6",
+     "tech_id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "tech_id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f65e-744f-b73c-ec99bd431b17",
+     "tech_id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "tech_id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "source": "drag",
+     "position_pinned": false
+    }
+   ],
+   "moves_proposed": 1,
+   "moves_accepted": 1,
+   "moves_reverted_threshold": 1,
+   "moves_reverted_cap": 0,
+   "moves_kept": [
+    "01a2179e-f2a9-744f-b73c-2c9b8727110c"
+   ],
+   "moves_reverted": [
+    "01a2179e-f2a9-744f-b73c-2c9b8727110c"
+   ],
+   "improvement_minutes": -24,
+   "threshold_minutes": 10,
+   "max_reassignments": 3,
+   "warm_started": true,
+   "surgical": true,
+   "reverted_to_incumbent": false,
+   "revert_reason": "total-drive improvement -24.0 min below swap_improvement_threshold_minutes=10; reverted 1 move(s), kept the insertion",
+   "stage": 3
+  },
+  "unassigned": []
+ },
+ "R2_drag": {
+  "request": {
+   "date": "2026-12-14",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "lat": 33.2148,
+     "lng": -97.1331,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    },
+    {
+     "id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    },
+    {
+     "id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    }
+   ],
+   "jobs": [
+    {
+     "id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "lat": 32.7763,
+     "lng": -96.7969,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "lat": 32.82,
+     "lng": -96.789,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    },
+    {
+     "id": "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "lat": 32.7473,
+     "lng": -97.0845,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f3e3-744f-b73c-680a99ff39d6",
+     "lat": 32.87,
+     "lng": -96.94,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    },
+    {
+     "id": "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "lat": 32.912,
+     "lng": -96.64,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f65e-744f-b73c-ec99bd431b17",
+     "lat": 33.039,
+     "lng": -96.803,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    }
+   ],
+   "stability": {
+    "pin_jobs": [
+     {
+      "job_id": "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+      "tech_id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+      "start_min": 180
+     }
+    ]
+   }
+  },
+  "routes": [
+   {
+    "tech": "OptDoors Tech 07",
+    "jobs": [
+     "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "01a2179e-f123-744f-b73b-edbd2558ed3c"
+    ]
+   },
+   {
+    "tech": "OptDoors Tech 08",
+    "jobs": [
+     "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "01a2179e-f3e3-744f-b73c-680a99ff39d6"
+    ]
+   },
+   {
+    "tech": "OptDoors Tech 09",
+    "jobs": [
+     "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "01a2179e-f65e-744f-b73c-ec99bd431b17"
+    ]
+   }
+  ],
+  "stability": {
+   "prev_solve_id": null,
+   "locked_jobs": [
+    {
+     "job_id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "tech_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "tech_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f3e3-744f-b73c-680a99ff39d6",
+     "tech_id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "tech_id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f65e-744f-b73c-ec99bd431b17",
+     "tech_id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "source": "protect_jobs",
+     "position_pinned": false
+    }
+   ],
+   "moves_proposed": 0,
+   "moves_accepted": 0,
+   "moves_reverted_threshold": 0,
+   "moves_reverted_cap": 0,
+   "improvement_minutes": 0,
+   "threshold_minutes": 0,
+   "max_reassignments": 0,
+   "reverted_to_incumbent": false,
+   "stage": 3
+  },
+  "unassigned": []
+ },
+ "R3_queue": {
+  "request": {
+   "date": "2026-12-14",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "lat": 33.2148,
+     "lng": -97.1331,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    },
+    {
+     "id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    },
+    {
+     "id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    }
+   ],
+   "jobs": [
+    {
+     "id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "lat": 32.7763,
+     "lng": -96.7969,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "lat": 32.82,
+     "lng": -96.789,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    },
+    {
+     "id": "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "lat": 32.7473,
+     "lng": -97.0845,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f3e3-744f-b73c-680a99ff39d6",
+     "lat": 32.87,
+     "lng": -96.94,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    },
+    {
+     "id": "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "lat": 32.912,
+     "lng": -96.64,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f65e-744f-b73c-ec99bd431b17",
+     "lat": 33.039,
+     "lng": -96.803,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    },
+    {
+     "id": "01a23ae0-0476-755a-b3ed-f9188d000891",
+     "lat": 32.7945,
+     "lng": -96.785,
+     "duration_min": 60,
+     "time_window": {
+      "start": "09:00",
+      "end": "16:00"
+     }
+    }
+   ]
+  },
+  "routes": [
+   {
+    "tech": "OptDoors Tech 07",
+    "jobs": [
+     "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "01a23ae0-0476-755a-b3ed-f9188d000891",
+     "01a2179e-f123-744f-b73b-edbd2558ed3c"
+    ]
+   },
+   {
+    "tech": "OptDoors Tech 08",
+    "jobs": [
+     "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "01a2179e-f3e3-744f-b73c-680a99ff39d6"
+    ]
+   },
+   {
+    "tech": "OptDoors Tech 09",
+    "jobs": [
+     "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "01a2179e-f65e-744f-b73c-ec99bd431b17"
+    ]
+   }
+  ],
+  "stability": {
+   "prev_solve_id": null,
+   "locked_jobs": [
+    {
+     "job_id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "tech_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "tech_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "tech_id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f3e3-744f-b73c-680a99ff39d6",
+     "tech_id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "tech_id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f65e-744f-b73c-ec99bd431b17",
+     "tech_id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "source": "protect_jobs",
+     "position_pinned": false
+    }
+   ],
+   "moves_proposed": 0,
+   "moves_accepted": 0,
+   "moves_reverted_threshold": 0,
+   "moves_reverted_cap": 0,
+   "improvement_minutes": 0,
+   "threshold_minutes": 0,
+   "max_reassignments": 0,
+   "reverted_to_incumbent": false,
+   "stage": 3
+  },
+  "unassigned": []
+ },
+ "R4_noT09": {
+  "request": {
+   "date": "2026-12-14",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "lat": 33.2148,
+     "lng": -97.1331,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    },
+    {
+     "id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    }
+   ],
+   "jobs": [
+    {
+     "id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "lat": 32.7763,
+     "lng": -96.7969,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "lat": 32.82,
+     "lng": -96.789,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    },
+    {
+     "id": "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "lat": 32.7473,
+     "lng": -97.0845,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f3e3-744f-b73c-680a99ff39d6",
+     "lat": 32.87,
+     "lng": -96.94,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    },
+    {
+     "id": "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "lat": 32.912,
+     "lng": -96.64,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f65e-744f-b73c-ec99bd431b17",
+     "lat": 33.039,
+     "lng": -96.803,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    }
+   ]
+  },
+  "routes": [
+   {
+    "tech": "OptDoors Tech 07",
+    "jobs": [
+     "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "01a2179e-f123-744f-b73b-edbd2558ed3c"
+    ]
+   },
+   {
+    "tech": "OptDoors Tech 08",
+    "jobs": [
+     "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "01a2179e-f3e3-744f-b73c-680a99ff39d6"
+    ]
+   }
+  ],
+  "stability": {
+   "prev_solve_id": null,
+   "locked_jobs": [
+    {
+     "job_id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "tech_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "tech_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "tech_id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f3e3-744f-b73c-680a99ff39d6",
+     "tech_id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "source": "protect_jobs",
+     "position_pinned": false
+    }
+   ],
+   "moves_proposed": 0,
+   "moves_accepted": 0,
+   "moves_reverted_threshold": 0,
+   "moves_reverted_cap": 0,
+   "improvement_minutes": 0,
+   "threshold_minutes": 0,
+   "max_reassignments": 0,
+   "reverted_to_incumbent": false,
+   "stage": 3
+  },
+  "unassigned": [
+   {
+    "job_id": "01a2179e-f65e-744f-b73c-ec99bd431b17",
+    "reason": "time_window_unsatisfiable",
+    "detail": "time window cannot be met inside the shift"
+   },
+   {
+    "job_id": "01a2179e-f528-744f-b73c-aac0f6db0e18",
+    "reason": "time_window_unsatisfiable",
+    "detail": "time window cannot be met inside the shift"
+   }
+  ]
+ },
+ "R6_ca": {
+  "request": {
+   "date": "2026-12-14",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "lat": 33.2148,
+     "lng": -97.1331,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    },
+    {
+     "id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    },
+    {
+     "id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    }
+   ],
+   "jobs": [
+    {
+     "id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "lat": 32.7763,
+     "lng": -96.7969,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "lat": 32.82,
+     "lng": -96.789,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    },
+    {
+     "id": "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "lat": 32.7473,
+     "lng": -97.0845,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f3e3-744f-b73c-680a99ff39d6",
+     "lat": 32.87,
+     "lng": -96.94,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    },
+    {
+     "id": "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "lat": 32.912,
+     "lng": -96.64,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f65e-744f-b73c-ec99bd431b17",
+     "lat": 33.039,
+     "lng": -96.803,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    }
+   ],
+   "current_assignments": [
+    {
+     "technician_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "job_ids": [
+      "01a2179e-ef87-744f-b73b-a830a5324dc4",
+      "01a2179e-f123-744f-b73b-edbd2558ed3c"
+     ]
+    },
+    {
+     "technician_id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "job_ids": [
+      "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+      "01a2179e-f3e3-744f-b73c-680a99ff39d6"
+     ]
+    },
+    {
+     "technician_id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "job_ids": [
+      "01a2179e-f528-744f-b73c-aac0f6db0e18",
+      "01a2179e-f65e-744f-b73c-ec99bd431b17"
+     ]
+    }
+   ]
+  },
+  "routes": [
+   {
+    "tech": "OptDoors Tech 07",
+    "jobs": [
+     "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "01a2179e-f123-744f-b73b-edbd2558ed3c"
+    ]
+   },
+   {
+    "tech": "OptDoors Tech 08",
+    "jobs": [
+     "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "01a2179e-f3e3-744f-b73c-680a99ff39d6"
+    ]
+   },
+   {
+    "tech": "OptDoors Tech 09",
+    "jobs": [
+     "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "01a2179e-f65e-744f-b73c-ec99bd431b17"
+    ]
+   }
+  ],
+  "stability": {
+   "prev_solve_id": null,
+   "locked_jobs": [
+    {
+     "job_id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "tech_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "tech_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "tech_id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f3e3-744f-b73c-680a99ff39d6",
+     "tech_id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "tech_id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "source": "protect_jobs",
+     "position_pinned": false
+    },
+    {
+     "job_id": "01a2179e-f65e-744f-b73c-ec99bd431b17",
+     "tech_id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "source": "protect_jobs",
+     "position_pinned": false
+    }
+   ],
+   "moves_proposed": 0,
+   "moves_accepted": 0,
+   "moves_reverted_threshold": 0,
+   "moves_reverted_cap": 0,
+   "improvement_minutes": 0,
+   "threshold_minutes": 0,
+   "max_reassignments": 0,
+   "reverted_to_incumbent": false,
+   "stage": 3
+  },
+  "unassigned": []
+ },
+ "R5_on": {
+  "request": {
+   "date": "2026-12-14",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "lat": 33.2148,
+     "lng": -97.1331,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    },
+    {
+     "id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    },
+    {
+     "id": "01a2179d-6707-733e-bb31-3cf6028b1046",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    }
+   ],
+   "jobs": [
+    {
+     "id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "lat": 32.7763,
+     "lng": -96.7969,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "lat": 32.82,
+     "lng": -96.789,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    },
+    {
+     "id": "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "lat": 32.7473,
+     "lng": -97.0845,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f3e3-744f-b73c-680a99ff39d6",
+     "lat": 32.87,
+     "lng": -96.94,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    },
+    {
+     "id": "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "lat": 32.912,
+     "lng": -96.64,
+     "duration_min": 60,
+     "time_window": {
+      "start": "08:00",
+      "end": "09:00"
+     }
+    },
+    {
+     "id": "01a2179e-f65e-744f-b73c-ec99bd431b17",
+     "lat": 33.039,
+     "lng": -96.803,
+     "duration_min": 60,
+     "time_window": {
+      "start": "14:00",
+      "end": "15:00"
+     }
+    }
+   ]
+  },
+  "routes": [
+   {
+    "tech": "OptDoors Tech 07",
+    "jobs": [
+     "01a2179e-f528-744f-b73c-aac0f6db0e18",
+     "01a2179e-f65e-744f-b73c-ec99bd431b17"
+    ]
+   },
+   {
+    "tech": "OptDoors Tech 08",
+    "jobs": [
+     "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "01a2179e-f123-744f-b73b-edbd2558ed3c"
+    ]
+   },
+   {
+    "tech": "OptDoors Tech 09",
+    "jobs": [
+     "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "01a2179e-f3e3-744f-b73c-680a99ff39d6"
+    ]
+   }
+  ],
+  "stability": null,
+  "unassigned": []
+ }
+}

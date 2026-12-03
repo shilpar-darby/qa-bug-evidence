@@ -1,0 +1,141 @@
+{
+ "N1_nadia_dallas_start": {
+  "request": {
+   "kind": "tidy",
+   "date": "2026-12-08",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a23a84-ec2f-7bb4-bf08-4f51957ed820",
+     "lat": 32.7767,
+     "lng": -96.797,
+     "shift_start": "08:00",
+     "shift_end": "23:00"
+    }
+   ],
+   "jobs": []
+  },
+  "status": "rejected",
+  "reason": "The start location of “technician 01a23a84-ec2f-7bb4-bf08-4f51957ed820” and this day’s jobs are too far apart to plan as one day: it is about 2381 km from the nearest job, “Ferry Building”, and a route can be planned across at most 400 km. The jobs themselves are close enough to plan together. Check the start location set for “technician 01a23a84-ec2f-7bb4-bf08-4f51957ed820” and correct it if it is wrong.",
+  "code": "span_too_large",
+  "details": {
+   "span_km": 2381,
+   "max_span_km": 400,
+   "from": "technician 01a23a84-ec2f-7bb4-bf08-4f51957ed820",
+   "to": "Ferry Building",
+   "far_point": "technician_start",
+   "technician_id": "01a23a84-ec2f-7bb4-bf08-4f51957ed820"
+  },
+  "tidy_outcome": null,
+  "excluded": null
+ },
+ "N2_marco_sf_start_dallas_job": {
+  "request": {
+   "kind": "tidy",
+   "date": "2026-12-08",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a238ba-9a88-799c-9ce4-73370e9be221",
+     "lat": 37.7752,
+     "lng": -122.4175,
+     "shift_start": "08:00",
+     "shift_end": "23:00"
+    }
+   ],
+   "jobs": []
+  },
+  "status": "ok",
+  "reason": null,
+  "code": null,
+  "details": null,
+  "tidy_outcome": "better",
+  "excluded": [
+   {
+    "kind": "job",
+    "id": "01a238ba-a8be-722f-9a1d-e47e1f651934",
+    "label": "Dallas Outlier",
+    "distance_km": 2381,
+    "nearest_planned": "Embarcadero Center",
+    "nearest_planned_id": "01a238ba-b142-722f-9a1e-a6d2c3d864e3",
+    "nearest_planned_kind": "job",
+    "reason": "out_of_range_for_day",
+    "cause": "span"
+   }
+  ]
+ },
+ "N3_sofia_sf": {
+  "request": {
+   "kind": "tidy",
+   "date": "2026-12-08",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a238ba-2e1d-799c-9ce3-95dd8c92e1f8",
+     "lat": 37.7752,
+     "lng": -122.4175,
+     "shift_start": "08:00",
+     "shift_end": "23:00"
+    }
+   ],
+   "jobs": []
+  },
+  "status": "ok",
+  "reason": null,
+  "code": null,
+  "details": null,
+  "tidy_outcome": "better",
+  "excluded": []
+ },
+ "N4_nadia_sf_start": {
+  "request": {
+   "kind": "tidy",
+   "date": "2026-12-08",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a23a84-ec2f-7bb4-bf08-4f51957ed820",
+     "lat": 37.7752,
+     "lng": -122.4175,
+     "shift_start": "08:00",
+     "shift_end": "23:00"
+    }
+   ],
+   "jobs": []
+  },
+  "status": "ok",
+  "reason": null,
+  "code": null,
+  "details": null,
+  "tidy_outcome": "unmeasured",
+  "excluded": []
+ },
+ "N5_marco_dallas_start": {
+  "request": {
+   "kind": "tidy",
+   "date": "2026-12-08",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a238ba-9a88-799c-9ce4-73370e9be221",
+     "lat": 32.7767,
+     "lng": -96.797,
+     "shift_start": "08:00",
+     "shift_end": "23:00"
+    }
+   ],
+   "jobs": []
+  },
+  "status": "rejected",
+  "reason": "These stops are too far apart to plan as one day: “Union Square” and “technician 01a238ba-9a88-799c-9ce4-73370e9be221” are about 2382 km apart, and a route can be planned across at most 400 km. Narrow the day to one region, or fix the location on whichever of those two is wrong.",
+  "code": "span_too_large",
+  "details": {
+   "span_km": 2382,
+   "max_span_km": 400,
+   "from": "Union Square",
+   "to": "technician 01a238ba-9a88-799c-9ce4-73370e9be221"
+  },
+  "tidy_outcome": null,
+  "excluded": null
+ }
+}

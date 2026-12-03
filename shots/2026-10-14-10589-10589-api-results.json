@@ -1,0 +1,410 @@
+{
+ "before": {
+  "gate_mode": "hard",
+  "routing_optimize_enabled": true,
+  "hitl_posture": "exceptions-only",
+  "rei_gate_mode": "warn",
+  "stability_cap": 6,
+  "routing_reoptimize_enabled": false,
+  "routing_optimize_default_notice_pending": false,
+  "route_notification_enabled": true,
+  "batch_planner_enabled": false,
+  "freshness_window_minutes": 30,
+  "fill_even_share": false,
+  "jobs_may_change_technician": false,
+  "customer_notice_policy": "ask"
+ },
+ "C6_T07": {
+  "request": {
+   "kind": "tidy",
+   "date": "2026-12-14",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    }
+   ],
+   "jobs": []
+  },
+  "solve_id": "01a23ae1-cd05-7967-b744-7bfc2aeccd74",
+  "tidy": {
+   "current_drive_min": 16,
+   "proposed_drive_min": 14,
+   "saving_min": 2,
+   "current_drive_miles": 9.7,
+   "proposed_drive_miles": 9.3,
+   "saving_miles": 0.4,
+   "outcome": "better",
+   "plan": [
+    {
+     "job_id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "technician_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "start": "2026-12-14T07:06:00-06:00",
+     "locked": false,
+     "moved": true
+    },
+    {
+     "job_id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "technician_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "start": "2026-12-14T08:24:00-06:00",
+     "locked": false,
+     "moved": true
+    }
+   ],
+   "moved_job_ids": [
+    "01a2179e-f123-744f-b73b-edbd2558ed3c",
+    "01a2179e-ef87-744f-b73b-a830a5324dc4"
+   ],
+   "locked_job_ids": []
+  }
+ },
+ "C0_T07": {
+  "request": {
+   "kind": "tidy",
+   "date": "2026-12-14",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    }
+   ],
+   "jobs": []
+  },
+  "solve_id": "",
+  "tidy": {
+   "current_drive_min": 16,
+   "proposed_drive_min": 16,
+   "saving_min": 0,
+   "current_drive_miles": 9.7,
+   "proposed_drive_miles": 9.7,
+   "saving_miles": 0,
+   "outcome": "not_better",
+   "plan": [
+    {
+     "job_id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "technician_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "start": "2026-12-14T08:00:00-06:00",
+     "locked": false,
+     "moved": false
+    },
+    {
+     "job_id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "technician_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "start": "2026-12-14T14:00:00-06:00",
+     "locked": false,
+     "moved": false
+    }
+   ],
+   "moved_job_ids": [],
+   "locked_job_ids": [],
+   "move_cap": {
+    "limit": 0,
+    "would_move": 2
+   }
+  }
+ },
+ "C0_T08": {
+  "request": {
+   "kind": "tidy",
+   "date": "2026-12-14",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    }
+   ],
+   "jobs": []
+  },
+  "solve_id": "",
+  "tidy": {
+   "current_drive_min": 54,
+   "proposed_drive_min": 54,
+   "saving_min": 0,
+   "current_drive_miles": 50,
+   "proposed_drive_miles": 50,
+   "saving_miles": 0,
+   "outcome": "not_better",
+   "plan": [
+    {
+     "job_id": "01a2179e-f2a9-744f-b73c-2c9b8727110c",
+     "technician_id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "start": "2026-12-14T08:00:00-06:00",
+     "locked": false,
+     "moved": false
+    },
+    {
+     "job_id": "01a2179e-f3e3-744f-b73c-680a99ff39d6",
+     "technician_id": "01a2179d-624b-733e-bb31-2935e9a037b7",
+     "start": "2026-12-14T14:00:00-06:00",
+     "locked": false,
+     "moved": false
+    }
+   ],
+   "moved_job_ids": [],
+   "locked_job_ids": [],
+   "move_cap": {
+    "limit": 0,
+    "would_move": 2
+   }
+  }
+ },
+ "C0_fill": {
+  "request": {
+   "kind": "fill",
+   "date": "2026-12-14",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    }
+   ],
+   "jobs": [],
+   "queue_job_ids": [
+    "01a23ae0-0476-755a-b3ed-f9188d000891"
+   ]
+  },
+  "solve_id": "01a23ae2-3563-7963-9417-38d90346f3b6",
+  "tidy": null
+ },
+ "C1_T07": {
+  "request": {
+   "kind": "tidy",
+   "date": "2026-12-14",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    }
+   ],
+   "jobs": []
+  },
+  "solve_id": "",
+  "tidy": {
+   "current_drive_min": 16,
+   "proposed_drive_min": 16,
+   "saving_min": 0,
+   "current_drive_miles": 9.7,
+   "proposed_drive_miles": 9.7,
+   "saving_miles": 0,
+   "outcome": "not_better",
+   "plan": [
+    {
+     "job_id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "technician_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "start": "2026-12-14T08:00:00-06:00",
+     "locked": false,
+     "moved": false
+    },
+    {
+     "job_id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "technician_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "start": "2026-12-14T14:00:00-06:00",
+     "locked": false,
+     "moved": false
+    }
+   ],
+   "moved_job_ids": [],
+   "locked_job_ids": [],
+   "move_cap": {
+    "limit": 1,
+    "would_move": 2
+   }
+  }
+ },
+ "C2_T07": {
+  "request": {
+   "kind": "tidy",
+   "date": "2026-12-14",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    }
+   ],
+   "jobs": []
+  },
+  "solve_id": "01a23ae1-cd05-7967-b744-7bfc2aeccd74",
+  "tidy": {
+   "current_drive_min": 16,
+   "proposed_drive_min": 14,
+   "saving_min": 2,
+   "current_drive_miles": 9.7,
+   "proposed_drive_miles": 9.3,
+   "saving_miles": 0.4,
+   "outcome": "better",
+   "plan": [
+    {
+     "job_id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "technician_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "start": "2026-12-14T07:06:00-06:00",
+     "locked": false,
+     "moved": true
+    },
+    {
+     "job_id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "technician_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "start": "2026-12-14T08:24:00-06:00",
+     "locked": false,
+     "moved": true
+    }
+   ],
+   "moved_job_ids": [
+    "01a2179e-f123-744f-b73b-edbd2558ed3c",
+    "01a2179e-ef87-744f-b73b-a830a5324dc4"
+   ],
+   "locked_job_ids": []
+  }
+ },
+ "bad": [
+  [
+   400,
+   {
+    "statusCode": 400,
+    "message": "stability_cap must be 0 or greater",
+    "errorCode": "BAD_REQUEST",
+    "timestamp": "2026-12-03T07:51:03.992Z",
+    "path": "/v1/jobs/dispatch/settings",
+    "trace_id": "4a35c1b5-eeee-11f1-950f-a19f1673f2c2",
+    "details": {
+     "validation": [
+      {
+       "field": "stability_cap",
+       "messages": [
+        "stability_cap must be 0 or greater"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  [
+   400,
+   {
+    "statusCode": 400,
+    "message": "stability_cap must be an integer",
+    "errorCode": "BAD_REQUEST",
+    "timestamp": "2026-12-03T07:51:04.939Z",
+    "path": "/v1/jobs/dispatch/settings",
+    "trace_id": "4ac69006-eeee-11f1-950f-c7f1dd991275",
+    "details": {
+     "validation": [
+      {
+       "field": "stability_cap",
+       "messages": [
+        "stability_cap must be an integer"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  [
+   400,
+   {
+    "statusCode": 400,
+    "message": "stability_cap must be an integer",
+    "errorCode": "BAD_REQUEST",
+    "timestamp": "2026-12-03T07:51:05.854Z",
+    "path": "/v1/jobs/dispatch/settings",
+    "trace_id": "4b522e38-eeee-11f1-950f-d5767a8551be",
+    "details": {
+     "validation": [
+      {
+       "field": "stability_cap",
+       "messages": [
+        "stability_cap must be an integer"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ ],
+ "after": {
+  "gate_mode": "hard",
+  "routing_optimize_enabled": true,
+  "hitl_posture": "exceptions-only",
+  "rei_gate_mode": "warn",
+  "stability_cap": 6,
+  "routing_reoptimize_enabled": false,
+  "routing_optimize_default_notice_pending": false,
+  "route_notification_enabled": true,
+  "batch_planner_enabled": false,
+  "freshness_window_minutes": 30,
+  "fill_even_share": false,
+  "jobs_may_change_technician": false,
+  "customer_notice_policy": "ask"
+ },
+ "C6b_T07": {
+  "request": {
+   "kind": "tidy",
+   "date": "2026-12-14",
+   "timezone": "America/Chicago",
+   "technicians": [
+    {
+     "id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "lat": 32.77985,
+     "lng": -96.80125,
+     "shift_start": "07:00",
+     "shift_end": "17:00"
+    }
+   ],
+   "jobs": []
+  },
+  "solve_id": "01a23ae1-cd05-7967-b744-7bfc2aeccd74",
+  "tidy": {
+   "current_drive_min": 16,
+   "proposed_drive_min": 14,
+   "saving_min": 2,
+   "current_drive_miles": 9.7,
+   "proposed_drive_miles": 9.3,
+   "saving_miles": 0.4,
+   "outcome": "better",
+   "plan": [
+    {
+     "job_id": "01a2179e-f123-744f-b73b-edbd2558ed3c",
+     "technician_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "start": "2026-12-14T07:06:00-06:00",
+     "locked": false,
+     "moved": true
+    },
+    {
+     "job_id": "01a2179e-ef87-744f-b73b-a830a5324dc4",
+     "technician_id": "01a2179d-5d85-733e-bb31-1b79115bb5ee",
+     "start": "2026-12-14T08:24:00-06:00",
+     "locked": false,
+     "moved": true
+    }
+   ],
+   "moved_job_ids": [
+    "01a2179e-f123-744f-b73b-edbd2558ed3c",
+    "01a2179e-ef87-744f-b73b-a830a5324dc4"
+   ],
+   "locked_job_ids": []
+  }
+ }
+}
