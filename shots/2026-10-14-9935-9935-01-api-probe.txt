@@ -1,0 +1,33 @@
+revenue-trend start month:400 | end month:400 | start year:400 | end year:400 | full dates:200 | full timestamps:200
+   msgs: start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28  ||  start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28
+job-report start month:400 | end month:400 | start year:400 | end year:400 | full dates:200 | full timestamps:200
+   msgs: start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28  ||  start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28
+invoice-funnel start month:400 | end month:400 | start year:400 | end year:400 | full dates:200 | full timestamps:200
+   msgs: start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28  ||  start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28
+payment-mix start month:400 | end month:400 | start year:400 | end year:400 | full dates:200 | full timestamps:200
+   msgs: start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28  ||  start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28
+job-profitability start month:400 | end month:400 | start year:400 | end year:400 | full dates:200 | full timestamps:200
+   msgs: start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28  ||  start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28
+timesheet start month:400 | end month:400 | start year:400 | end year:400 | full dates:200 | full timestamps:200
+   msgs: start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28  ||  start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28
+shift-and-jobs start month:400 | end month:400 | start year:400 | end year:400 | full dates:200 | full timestamps:200
+   msgs: start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28  ||  start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28
+sla-performance start month:400 | end month:400 | start year:400 | end year:400 | full dates:200 | full timestamps:200
+   msgs: start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28  ||  start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28
+utilization start month:400 | end month:400 | start year:400 | end year:400 | full dates:200 | full timestamps:200
+   msgs: start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28  ||  start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28
+response-time start month:400 | end month:400 | start year:400 | end year:400 | full dates:200 | full timestamps:200
+   msgs: start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28  ||  start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28
+jobs-completed start month:400 | end month:400 | start year:400 | end year:400 | full dates:200 | full timestamps:200
+   msgs: start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28  ||  start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28
+DOWNLOAD revenue-trend start month 400 {"statusCode":400,"message":"Invalid request: format is required","errorCode":"BAD_REQUEST","timestamp":"2026-12-07T04:52:48.633Z","path":"/v1/reports/84f2fa00-
+DOWNLOAD revenue-trend end month 400 {"statusCode":400,"message":"Invalid request: format is required","errorCode":"BAD_REQUEST","timestamp":"2026-12-07T04:52:49.541Z","path":"/v1/reports/84f2fa00-
+DOWNLOAD revenue-trend start year 400 {"statusCode":400,"message":"Invalid request: format is required","errorCode":"BAD_REQUEST","timestamp":"2026-12-07T04:52:50.449Z","path":"/v1/reports/84f2fa00-
+DOWNLOAD revenue-trend end year 400 {"statusCode":400,"message":"Invalid request: format is required","errorCode":"BAD_REQUEST","timestamp":"2026-12-07T04:52:51.456Z","path":"/v1/reports/84f2fa00-
+DOWNLOAD revenue-trend full dates 400 {"statusCode":400,"message":"Invalid request: format is required","errorCode":"BAD_REQUEST","timestamp":"2026-12-07T04:52:52.447Z","path":"/v1/reports/84f2fa00-
+DOWNLOAD revenue-trend full timestamps 400 {"statusCode":400,"message":"Invalid request: format is required","errorCode":"BAD_REQUEST","timestamp":"2026-12-07T04:52:53.367Z","path":"/v1/reports/84f2fa00-
+200 text/csv; charset=utf-8 b'\xef\xbb\xbfBranch,Period,Revenue ($),Invoices paid,Average Invoice ($)\nAll Branches,2026-11-01,7155.28,52,137.60\n'
+{'ERR': 400, 'body': '{"statusCode":400,"message":"start_date must be a real calendar date in ISO 8601 form, for example 2026-02-28","errorCode":"BAD_REQUEST","timestamp":"2026-12-07T04:52:57.417Z","path":"/v1/reports/6308fed1-661f-4011-89bf-e117fe1b673e/download","trace_id":"122b1f6f-f1fa-11f1-93f4-952060286098"}'}
+20261110 400
+2026-W46 400
+2026-02-30 400
